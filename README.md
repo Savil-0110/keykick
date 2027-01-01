@@ -23,7 +23,7 @@
   <code>Офлайн-прогресс в браузере / Local-First</code>
 </p>
 
-![KeyKick — живой геймплей: урок-матч, 3D-газета клуба и путь от Двора до Кубка мира](media/readme/00-hero-teaser.gif)
+![KeyKick — живой геймплей: урок-матч, 3D-газета клуба и путь от Двора до Кубка мира](media/readme/00-hero-teaser.webp)
 
 </div>
 
