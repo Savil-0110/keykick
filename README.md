@@ -27,7 +27,9 @@
 
 </div>
 
-<!-- VIDEO_TRAILER_URL: перетащи MP4 ниже этой строки или пришли полученную ссылку user-attachments -->
+### 🎬 Трейлер со звуком (41 с) / Watch 41s Trailer (with Sound)
+
+https://github.com/user-attachments/assets/63155e16-afcc-4bba-93be-9a64d5d12f93
 
 ---
 
