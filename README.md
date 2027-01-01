@@ -23,9 +23,11 @@
   <code>Офлайн-прогресс в браузере / Local-First</code>
 </p>
 
-![KeyKick — вечерний золотой стадион «Коробка»](media/readme/01-hero-stadium.jpg)
+![KeyKick — живой геймплей: урок-матч, 3D-газета клуба и путь от Двора до Кубка мира](media/readme/00-hero-teaser.gif)
 
 </div>
+
+<!-- VIDEO_TRAILER_URL: перетащи MP4 ниже этой строки или пришли полученную ссылку user-attachments -->
 
 ---
 
